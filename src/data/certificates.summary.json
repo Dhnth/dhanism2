@@ -1,0 +1,137 @@
+[
+  {
+    "id": "01",
+    "title": "Coding Camp 2026",
+    "issuer": "Coding Camp 2026 / IDCamp",
+    "skills": "Full-Stack Web Development, Software Engineering",
+    "year": "2026",
+    "pdf": "/certificates/coding-camp-2026-certificate-cfs202d6y039.pdf",
+    "preview": "/preview/coding-camp-2026-certificate-cfs202d6y039.webp"
+  },
+  {
+    "id": "02",
+    "title": "MIA Finalis — Web in Action",
+    "issuer": "KSM Multimedia UPN Veteran Jakarta",
+    "skills": "Web Development, Competition, Finalis 10 Besar",
+    "year": "2025",
+    "pdf": "/certificates/mia-finalis.pdf",
+    "preview": "/preview/mia-finalis.webp"
+  },
+  {
+    "id": "03",
+    "title": "Menjadi React Web Developer Expert",
+    "issuer": "Dicoding Indonesia",
+    "skills": "Advanced React, Performance Optimization, Hooks, Redux",
+    "year": "2026",
+    "pdf": "/certificates/react-expert.pdf",
+    "preview": "/preview/react-expert.webp"
+  },
+  {
+    "id": "04",
+    "title": "Menjadi Node.js Application Developer",
+    "issuer": "Dicoding Indonesia",
+    "skills": "Node.js, REST API, Express, Backend Fundamentals",
+    "year": "2026",
+    "pdf": "/certificates/nodejs.pdf",
+    "preview": "/preview/nodejs.webp"
+  },
+  {
+    "id": "05",
+    "title": "Belajar Fundamental Aplikasi Web dengan React",
+    "issuer": "Dicoding Indonesia",
+    "skills": "React.js, Component Lifecycle, JSX, State Management",
+    "year": "2026",
+    "pdf": "/certificates/fundamental-react.pdf",
+    "preview": "/preview/fundamental-react.webp"
+  },
+  {
+    "id": "06",
+    "title": "Belajar Membuat Aplikasi Web dengan React",
+    "issuer": "Dicoding Indonesia",
+    "skills": "React, Component, Styling, Web Apps",
+    "year": "2026",
+    "pdf": "/certificates/react-dasar.pdf",
+    "preview": "/preview/react-dasar.webp"
+  },
+  {
+    "id": "07",
+    "title": "Belajar Dasar Pemrograman Web",
+    "issuer": "Dicoding Indonesia",
+    "skills": "HTML, CSS, JavaScript, Web Fundamentals",
+    "year": "2026",
+    "pdf": "/certificates/frontend.pdf",
+    "preview": "/preview/frontend.webp"
+  },
+  {
+    "id": "08",
+    "title": "Belajar Membuat Front-End Web untuk Pemula",
+    "issuer": "Dicoding Indonesia",
+    "skills": "Front-End, DOM, Local Storage, Web Layout",
+    "year": "2026",
+    "pdf": "/certificates/frontend-pemula.pdf",
+    "preview": "/preview/frontend-pemula.webp"
+  },
+  {
+    "id": "09",
+    "title": "Belajar Back-End Pemula dengan JavaScript",
+    "issuer": "Dicoding Indonesia",
+    "skills": "Back-End, Node.js, REST API, JavaScript",
+    "year": "2026",
+    "pdf": "/certificates/backend-pemula.pdf",
+    "preview": "/preview/backend-pemula.webp"
+  },
+  {
+    "id": "10",
+    "title": "Belajar Dasar Pemrograman JavaScript",
+    "issuer": "Dicoding Indonesia",
+    "skills": "JavaScript, Programming Logic, Basic Programming",
+    "year": "2026",
+    "pdf": "/certificates/bdpj.pdf",
+    "preview": "/preview/bdpj.webp"
+  },
+  {
+    "id": "11",
+    "title": "Pengenalan ke Logika Pemrograman",
+    "issuer": "Dicoding Indonesia",
+    "skills": "Programming Logic 101, Algorithms, Problem Solving",
+    "year": "2026",
+    "pdf": "/certificates/logic-programing-101.pdf",
+    "preview": "/preview/logic-programing-101.webp"
+  },
+  {
+    "id": "12",
+    "title": "Memulai Dasar Pemrograman untuk Menjadi Pengembang",
+    "issuer": "Dicoding Indonesia",
+    "skills": "Programming Fundamentals, Developer Mindset",
+    "year": "2026",
+    "pdf": "/certificates/memulai-pemrograman.pdf",
+    "preview": "/preview/memulai-pemrograman.webp"
+  },
+  {
+    "id": "13",
+    "title": "English for Developers",
+    "issuer": "Coding Camp / IDCamp",
+    "skills": "Technical English, Documentation, Communication",
+    "year": "2026",
+    "pdf": "/certificates/english-cc.pdf",
+    "preview": "/preview/english-cc.webp"
+  },
+  {
+    "id": "14",
+    "title": "Introduction to Financial Literacy",
+    "issuer": "Dicoding Indonesia",
+    "skills": "Personal Finance, Budgeting, Financial Planning",
+    "year": "2025",
+    "pdf": "/certificates/financial.pdf",
+    "preview": "/preview/financial.webp"
+  },
+  {
+    "id": "15",
+    "title": "UPI Recognition",
+    "issuer": "Universitas Pendidikan Indonesia",
+    "skills": "Academic Achievement, Technical Showcase",
+    "year": "2026",
+    "pdf": "/certificates/upi.webp",
+    "preview": "/preview/upi.webp"
+  }
+]

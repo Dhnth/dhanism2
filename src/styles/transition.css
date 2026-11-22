@@ -1,0 +1,116 @@
+/* ============================================================
+ * Page transition — sidebar drawer
+ * Animasi digerakkan GSAP (src/lib/motion.ts), file ini hanya
+ * menyediakan geometri & tipografi layer.
+ * ============================================================ */
+
+.pt {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint;
+}
+
+.pt[data-phase='covering'],
+.pt[data-phase='covered'],
+.pt[data-phase='revealing'] {
+  pointer-events: auto;
+}
+
+/* ---- Layers (posisi awal di luar layar kanan) ---- */
+.pt__layer {
+  position: absolute;
+  inset: 0;
+  transform: translate3d(100%, 0, 0);
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.pt__layer[data-layer='paper'] { background: var(--paper); }
+.pt__layer[data-layer='ink']   { background: var(--ink);   }
+.pt__layer[data-layer='black'] { background: #000000;      }
+
+.pt__edge {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.32);
+}
+
+/* ---- Meta label di dalam layer hitam ---- */
+.pt__meta {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 32px 85px;
+  color: var(--paper);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.pt__index {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: rgba(251, 249, 249, 0.5);
+}
+
+.pt__title {
+  margin-top: 21px;
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 9vw, 7.5rem);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+  color: var(--paper);
+}
+
+.pt__footer {
+  position: absolute;
+  left: 85px;
+  right: 85px;
+  bottom: 48px;
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(251, 249, 249, 0.35);
+}
+
+@media (max-width: 768px) {
+  .pt__meta   { padding: 27px 32px; }
+  .pt__footer { left: 32px; right: 32px; bottom: 32px; }
+}
+
+/* ---- Varian fade (back / forward / reduced-motion) ---- */
+.pt[data-variant='fade'] .pt__layer { display: none; }
+.pt[data-variant='fade'] .pt__meta  { display: none; }
+
+.pt[data-variant='fade']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #000000;
+  opacity: 0;
+  transition: opacity 200ms linear;
+}
+.pt[data-variant='fade'][data-phase='covering']::after,
+.pt[data-variant='fade'][data-phase='covered']::after {
+  opacity: 1;
+}
+.pt[data-variant='fade'][data-phase='revealing']::after {
+  opacity: 0;
+  transition-duration: 220ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pt[data-variant='fade']::after { transition-duration: 80ms; }
+}

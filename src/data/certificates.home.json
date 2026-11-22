@@ -1,0 +1,65 @@
+[
+  {
+    "id": "01",
+    "title": "BDPJ Certificate",
+    "issuer": "Dicoding Indonesia / IDCamp",
+    "skills": "Basic Programming, Software Development, Logic",
+    "year": "2026",
+    "pdf": "/certificates/bdpj.pdf",
+    "preview": "/preview/bdpj.webp"
+  },
+  {
+    "id": "02",
+    "title": "Coding Camp 2026 Certificate",
+    "issuer": "Coding Camp 2026",
+    "skills": "Full-Stack Web Development, Software Engineering",
+    "year": "2026",
+    "pdf": "/certificates/coding-camp-2026-certificate-cfs202d6y039.pdf",
+    "preview": "/preview/coding-camp-2026-certificate-cfs202d6y039.webp"
+  },
+  {
+    "id": "03",
+    "title": "English for Developers",
+    "issuer": "Coding Camp / IDCamp",
+    "skills": "Technical English, Documentation, Communication",
+    "year": "2026",
+    "pdf": "/certificates/english-cc.pdf",
+    "preview": "/preview/english-cc.webp"
+  },
+  {
+    "id": "04",
+    "title": "Fundamental React",
+    "issuer": "Dicoding Indonesia",
+    "skills": "React.js, Component Lifecycle, JSX, State Management",
+    "year": "2026",
+    "pdf": "/certificates/fundamental-react.pdf",
+    "preview": "/preview/fundamental-react.webp"
+  },
+  {
+    "id": "05",
+    "title": "Node.js Backend Developer",
+    "issuer": "Dicoding Indonesia",
+    "skills": "Node.js, REST API, Express, Backend Fundamentals",
+    "year": "2026",
+    "pdf": "/certificates/nodejs.pdf",
+    "preview": "/preview/nodejs.webp"
+  },
+  {
+    "id": "06",
+    "title": "React Expert Certificate",
+    "issuer": "Dicoding Indonesia",
+    "skills": "Advanced React, Performance Optimization, Hooks, Redux",
+    "year": "2026",
+    "pdf": "/certificates/react-expert.pdf",
+    "preview": "/preview/react-expert.webp"
+  },
+  {
+    "id": "07",
+    "title": "UPI Recognition",
+    "issuer": "Universitas Pendidikan Indonesia",
+    "skills": "Academic Achievement, Technical Showcase",
+    "year": "2026",
+    "pdf": "/certificates/upi.webp",
+    "preview": "/preview/upi.webp"
+  }
+]

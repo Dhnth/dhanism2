@@ -1,0 +1,11 @@
+{
+  "images": [
+    { "src": "/img/intro/3903.jpg",    "alt": "Intro visual 1" },
+    { "src": "/img/intro/10782.jpg",   "alt": "Intro visual 2" },
+    { "src": "/img/intro/13629.png",   "alt": "Intro visual 3" },
+    { "src": "/img/intro/13666.png",   "alt": "Intro visual 4" },
+    { "src": "/img/intro/15168.png",   "alt": "Intro visual 5" },
+    { "src": "/img/intro/27333.jpg",   "alt": "Intro visual 6" },
+    { "src": "/img/intro/27474.png",   "alt": "Intro visual 7" }
+  ]
+}

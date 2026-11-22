@@ -1,0 +1,72 @@
+{
+  "projects": [
+    {
+      "id": "01",
+      "title": "Visitrack",
+      "role": "Full-Stack Developer",
+      "description": "Multi-tenant digital guest book system with QR verification, real-time monitoring, and exportable analytics.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "MySQL",
+        "NextAuth.js",
+        "Pusher",
+        "Nodemailer",
+        "Framer Motion",
+        "Lucide React",
+        "ExcelJS",
+        "QRCode"
+      ],
+      "github": "https://github.com/Dhnth/VisiTrack",
+      "deploy": "https://getvisitrack.tech",
+      "image": "/img/project/visitrack.webp"
+    },
+    {
+      "id": "02",
+      "title": "Ratan Bakery",
+      "role": "Full-Stack Developer",
+      "description": "Full-stack bakery management platform with customer & admin portals, real-time delivery tracking, and interactive maps.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "MySQL",
+        "NextAuth.js",
+        "Pusher",
+        "Nodemailer",
+        "Framer Motion",
+        "Leaflet",
+        "ExcelJS",
+        "bcrypt"
+      ],
+      "github": "https://github.com/Dhnth/Ratan_Bakery",
+      "deploy": null,
+      "image": "/img/project/ratan-bakery.webp"
+    },
+    {
+      "id": "03",
+      "title": "MTK Academy",
+      "role": "Full-Stack Developer",
+      "description": "Gamified math platform with real-time 1v1 duels, multiplayer battles, and role-based dashboards.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Supabase",
+        "NextAuth.js",
+        "Pusher",
+        "Shadcn/UI",
+        "Lucide React",
+        "SheetJS (XLSX)"
+      ],
+      "github": "https://github.com/Dhnth/mtk-academy",
+      "deploy": "https://mtk-academy.vercel.app/",
+      "image": "/img/project/mtk-academy.webp"
+    }
+  ]
+}

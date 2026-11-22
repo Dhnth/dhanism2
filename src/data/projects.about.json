@@ -1,0 +1,278 @@
+{
+  "intro": {
+    "title": "Featured Projects",
+    "subtitle": "A collection of architectural web applications, systems, and immersive digital experiences crafted with precision."
+  },
+  "projects": [
+    {
+      "id": "01",
+      "title": "Visitrack",
+      "image": "/img/project/visitrack.webp",
+      "description": "VisiTrack is a multi-tenant digital guest book system with QR code verification, real-time monitoring, and 5 roles (Superadmin, Admin, PPID, Petugas, Guest). Features automated check-ins, photo validation, live dashboards, and exportable analytics reports.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "MySQL",
+        "NextAuth.js",
+        "Pusher",
+        "Nodemailer",
+        "Framer Motion",
+        "Lucide React",
+        "ExcelJS",
+        "QRCode"
+      ],
+      "github": "https://github.com/Dhnth/VisiTrack",
+      "deploy": "https://getvisitrack.tech"
+    },
+    {
+      "id": "02",
+      "title": "Ratan Bakery",
+      "image": "/img/project/ratan-bakery.webp",
+      "description": "Ratan Bakery is a full-stack bakery management platform with customer and admin portals for product browsing, ordering, real-time delivery tracking, and business data management. Features RBAC, interactive maps with delivery routing, email notifications, Excel export, and real-time WebSocket updates.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "MySQL",
+        "NextAuth.js",
+        "Pusher",
+        "Nodemailer",
+        "Framer Motion",
+        "Leaflet",
+        "ExcelJS",
+        "bcrypt"
+      ],
+      "github": "https://github.com/Dhnth/Ratan_Bakery",
+      "deploy": null
+    },
+    {
+      "id": "03",
+      "title": "Mtk Academy",
+      "image": "/img/project/mtk-academy.webp",
+      "description": "MTK Academy is a gamified math platform with real-time 1v1 duels, multiplayer battles, and leaderboards. Features role-based dashboards for students, teachers, and secretaries, plus teacher monitoring and Excel reporting with custom sound effects and secure authentication.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Supabase",
+        "NextAuth.js",
+        "Pusher",
+        "Shadcn/UI",
+        "Lucide React",
+        "SheetJS (XLSX)"
+      ],
+      "github": "https://github.com/Dhnth/mtk-academy",
+      "deploy": "https://mtk-academy.vercel.app/"
+    },
+    {
+      "id": "04",
+      "title": "KRP Registration",
+      "image": "/img/project/krp-registration.webp",
+      "description": "KRP Registration is a web application built with custom PHP MVC architecture for managing youth library community registrations. It features native PHP routing, database management, session handling, and Tailwind CSS for responsive UI, with PHPSpreadsheet integration for data export capabilities.",
+      "techStack": [
+        "PHP",
+        "MySQL",
+        "Tailwind CSS",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PhpSpreadsheet",
+        "Composer"
+      ],
+      "github": "https://github.com/yourusername/digital-guestbook",
+      "deploy": "http://pendaftarankrp.gt.tc"
+    },
+    {
+      "id": "05",
+      "title": "Buku Tamu Simple",
+      "image": "/img/project/buku-tamu-simple.webp",
+      "description": "Buku Tamu Simple is a single-page digital guestbook app for managing visitor entries with QR code generation, scanning, and Excel import/export. Built with a modern frontend stack and Supabase backend.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Supabase",
+        "React Router DOM",
+        "Lucide React",
+        "ExcelJS",
+        "QRCode React"
+      ],
+      "github": "https://github.com/Dhnth/buku_tamu_simple",
+      "deploy": "https://perpussmk1banjar.netlify.app/tamu"
+    },
+    {
+      "id": "06",
+      "title": "Portfolio Website",
+      "image": "/img/project/portfolio-website.webp",
+      "description": "This is my previous personal portfolio website, built before the current version. It features a clean, responsive design with animated UI elements and an interactive resume section to showcase my projects, skills, and professional experience.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Radix UI",
+        "Shadcn/UI",
+        "Lucide React",
+        "Framer Motion"
+      ],
+      "github": "https://github.com/Dhnth/PortfolioDhanis",
+      "deploy": "https://portfolio-dhanis.netlify.app"
+    },
+    {
+      "id": "07",
+      "title": "Student List",
+      "image": "/img/project/student-list.webp",
+      "description": "A desktop-oriented web application for managing student attendance with login authentication, CRUD operations, and user-friendly data display optimized for desktop screens.",
+      "techStack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "PhpSpreadsheet",
+        "jQuery"
+      ],
+      "github": "https://github.com/Dhnth/daftarMurid",
+      "deploy": "https://yourstudentlist.gt.tc/"
+    },
+    {
+      "id": "08",
+      "title": "Parallax Landing Page",
+      "image": "/img/project/parallax-landing-page.webp",
+      "description": "A visually engaging landing page featuring smooth parallax scrolling and scroll-triggered animations, optimized exclusively for desktop viewing.",
+      "techStack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "AOS"
+      ],
+      "github": "https://github.com/Dhnth/tugasdhns",
+      "deploy": "https://dhnth.github.io/tugasdhns/"
+    },
+    {
+      "id": "09",
+      "title": "Simple Landing Page",
+      "image": "/img/project/simple-landing-page.webp",
+      "description": "A fully responsive landing page built from scratch that adapts to desktop and tablet screens, featuring interactive elements and scroll animations for enhanced user engagement.",
+      "techStack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "AOS"
+      ],
+      "github": "https://github.com/Dhnth/CookBookKu",
+      "deploy": "https://cookbookku.netlify.app/"
+    },
+    {
+      "id": "10",
+      "title": "Literasi KRP",
+      "image": "/img/project/literasi-krp.webp",
+      "description": "Literasi KRP is an interactive literacy event management platform with participant registration, admin dashboard, and a Gacha system for randomly selecting winners. Features include Excel export with professional styling, responsive design, and form status control with countdown waiting page.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "NextAuth.js",
+        "Shadcn/UI",
+        "Lucide React",
+        "Framer Motion",
+        "xlsx-js-style"
+      ],
+      "github": "https://github.com/Dhnth/pekasi",
+      "deploy": "https://pekasi.vercel.app/"
+    },
+    {
+      "id": "11",
+      "title": "Siswa Pintar",
+      "image": "/img/project/siswa-pintar.webp",
+      "description": "SiswaPintar is a study platform containing exam material outlines (kisi-kisi) and answer keys to help students prepare before tests. Features organized subject materials, structured learning content, and easy-to-navigate study guides for efficient exam preparation.",
+      "techStack": [
+        "React",
+        "JavaScript",
+        "Vite",
+        "CSS",
+        "ESLint"
+      ],
+      "github": "https://github.com/Dhnth/SiswaPintar",
+      "deploy": "https://siswapintar.vercel.app/"
+    },
+    {
+      "id": "12",
+      "title": "Woodland Guardian",
+      "image": "/img/project/woodland-guardian.webp",
+      "description": "Woodland Guardian is a 2D action-adventure game that puts you in the boots of the forest's last protector. As darkness begins to consume the ancient woods, you must fight your way through six challenging stages, master a three-hit combo attack system, and time your parries perfectly to survive.",
+      "techStack": [
+        "Unity",
+        "C#"
+      ],
+      "github": null,
+      "deploy": "https://pplgsmknesaba.itch.io/woodland-guardian/"
+    },
+    {
+      "id": "13",
+      "title": "Riloka",
+      "type": "team",
+      "role": "Frontend Developer",
+      "contribution": "Helped build the main UMKM page, product detail page, and login page. Implemented responsive and interactive UI/UX designs.",
+      "image": "/img/project/riloka.webp",
+      "description": "Riloka is a platform built to showcase local MSMEs (micro, small, and medium enterprises), making it easy for people to find the food they want.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "Tailwind CSS"
+      ],
+      "github": "https://github.com/mwhehe30/Riloka",
+      "deploy": "https://rilokaa.vercel.app/"
+    },
+    {
+      "id": "14",
+      "title": "GapS",
+      "type": "team",
+      "role": "Project Manager & Frontend Developer",
+      "contribution": "Helped manage the project and build the frontend components. Implemented responsive and interactive UI/UX designs, Built the forgot password page with email-based password reset functionality.",
+      "image": "/img/project/gaps.webp",
+      "description": "GapS is a platform for calculating the gap between current skills and desired job requirements, helping users identify their skill gaps.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Lucide React"
+      ],
+      "github": "https://github.com/mwhehe30/gaps",
+      "deploy": "gap-s.vercel.app"
+    },
+    {
+      "id": "15",
+      "title": "Smeatweet",
+      "image": "/img/project/smeatweet.webp",
+      "description": "Smeatweet is a digital school bulletin board (mading) where students post announcements and admins moderate them. Text-only posts are published instantly after passing a configurable bad-word filter, while image posts enter an admin approval queue — balancing instant sharing with community safety.",
+      "techStack": [
+        "Laravel",
+        "PHP",
+        "Blade",
+        "Tailwind CSS",
+        "Alpine.js",
+        "MySQL",
+        "Vite",
+        "Laravel Fortify"
+      ],
+      "github": "https://github.com/Dhnth/smeatweet",
+      "deploy": null
+    }
+  ],
+  "outro": {
+    "title": "Explore the Codebase",
+    "subtitle": "Every project represents a commitment to clean design, modular scalability, and robust system architecture."
+  }
+}

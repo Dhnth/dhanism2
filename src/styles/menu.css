@@ -1,0 +1,470 @@
+/* ============================================================
+ * Site header
+ * ============================================================ */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  mix-blend-mode: difference;
+  color: #ffffff;
+  pointer-events: none;
+  animation: appear-fade 700ms var(--ease-out) both;
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 27px 32px;
+}
+
+@media (min-width: 768px) {
+  .site-header__inner { padding: 32px 85px; }
+}
+
+/* Hormati notch / safe-area atas */
+.site-header__inner {
+  padding-top: max(27px, env(safe-area-inset-top));
+}
+
+@media (min-width: 768px) {
+  .site-header__inner {
+    padding-top: max(32px, env(safe-area-inset-top));
+  }
+}
+
+.site-header a,
+.site-header button { pointer-events: auto; }
+
+/* ---- Logo ---- */
+.logo-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 74px;
+  height: 74px;
+}
+
+.logo-mark {
+  position: relative;
+  z-index: 2;
+  font-family: var(--font-serif);
+  font-size: 1.625rem;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+.logo-orbit {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 149px;
+  height: 149px;
+  translate: -50% -50%;
+  opacity: 0;
+  transition: opacity 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.logo-link:hover .logo-orbit,
+.logo-link:focus-visible .logo-orbit { opacity: 1; }
+
+@media (min-width: 768px) {
+  .logo-link  { width: 101px; height: 101px; }
+  .logo-mark  { font-size: 2rem; }
+  .logo-orbit { width: 197px; height: 197px; }
+}
+
+/* ---- Menu toggle ---- */
+.menu-toggle {
+  min-height: 59px;
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  border: 0;
+  padding: 11px 0;
+  color: inherit;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  gap: 13px;
+}
+
+@media (min-width: 768px) { .menu-toggle { font-size: 0.8125rem; } }
+
+.menu-toggle__lines {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 27px;
+}
+
+.menu-toggle__lines span {
+  display: block;
+  height: 1px;
+  background: currentColor;
+  transition: width 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.menu-toggle__lines span:nth-child(2) { width: 70%; }
+
+.menu-toggle[aria-expanded='true'] .menu-toggle__lines span:nth-child(2) {
+  width: 100%;
+}
+
+.toggle-label {
+  display: block;
+  height: 1em;
+  min-width: 4.6em;
+  overflow: hidden;
+}
+
+.toggle-label__inner {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  transition: transform 300ms cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.toggle-label__inner > span {
+  display: block;
+  height: 1em;
+  line-height: 1;
+}
+
+.menu-toggle[aria-expanded='true'] .toggle-label__inner {
+  transform: translateY(-100%);
+}
+
+/* ============================================================
+ * Sidebar menu
+ *
+ * Animasi buka/tutup dijalankan GSAP memakai drawerCover/drawerReveal
+ * (src/lib/motion.ts) — fungsi yang sama dengan page transition,
+ * sehingga gerak sidebar identik dengan perpindahan halaman.
+ * ============================================================ */
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint;
+}
+
+.menu.menu-is-open { pointer-events: auto; }
+
+/* ---- Prelayers ---- */
+.menu__prelayers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.menu__layer,
+.menu__panel {
+  transform: translate3d(100%, 0, 0);
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.menu__layer {
+  position: absolute;
+  inset: 0;
+}
+
+.menu__layer[data-layer='paper'] { background: var(--paper); }
+.menu__layer[data-layer='ink']   { background: var(--ink);   }
+
+/* ---- Panel utama (layer hitam teratas) ---- */
+.menu__panel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: #000000;
+  color: var(--paper);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  padding:
+    calc(96px + env(safe-area-inset-top)) 32px
+    calc(48px + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 768px) {
+  .menu__panel {
+    padding:
+      calc(117px + env(safe-area-inset-top)) 85px
+      calc(64px + env(safe-area-inset-bottom));
+  }
+}
+
+.menu__edge {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.32);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.menu__panel-inner {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+}
+
+/* ---- Tombol close (X) ---- */
+.menu__close {
+  position: absolute;
+  top: 27px;
+  right: 32px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 53px;
+  height: 53px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 3px;
+  color: rgba(251, 249, 249, 0.7);
+  cursor: pointer;
+  transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.menu__close:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .menu__close { top: 32px; right: 64px; }
+}
+
+/* ============================================================
+ * Konten panel
+ * ============================================================ */
+.menu__nav { margin-top: 27px; }
+
+@media (min-width: 768px) { .menu__nav { margin-top: 43px; } }
+
+.menu__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.menu__item {
+  display: flex;
+  align-items: baseline;
+  gap: 19px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 13px 0;
+  transition: border-color 220ms var(--ease-out);
+}
+
+.menu__item:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+@media (min-width: 768px) {
+  .menu__item { padding: 16px 0; }
+}
+
+.menu__index {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.2em;
+  color: rgba(251, 249, 249, 0.3);
+  min-width: 29px;
+  flex-shrink: 0;
+  transition: color 220ms var(--ease-out);
+}
+
+.menu__item:hover .menu__index {
+  color: rgba(251, 249, 249, 0.75);
+}
+
+.menu__link {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--paper);
+  font-family: var(--font-serif);
+  font-size: clamp(2.6rem, 7vw, 6.5rem);
+  font-weight: 400;
+  line-height: 0.92;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 240ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 240ms cubic-bezier(0.16, 1, 0.3, 1),
+              letter-spacing 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Hover di seluruh baris menu (bukan hanya teks) — seperti portfolio lama */
+.menu__item:hover .menu__link,
+.menu__link:focus-visible {
+  color: #ffffff;
+  transform: translateX(13px);
+}
+
+@media (min-width: 768px) {
+  .menu__item:hover .menu__link,
+  .menu__link:focus-visible {
+    letter-spacing: 0.035em;
+  }
+}
+
+/* Item lain meredup saat satu item di-hover */
+.menu__list:has(.menu__item:hover) .menu__item:not(:hover) .menu__link {
+  opacity: 0.35;
+}
+
+.menu__list:has(.menu__item:hover) .menu__item:not(:hover) .menu__index {
+  opacity: 0.4;
+}
+
+.menu__item:hover .menu__subtitle {
+  color: rgba(251, 249, 249, 0.65);
+}
+
+/* Floating thumbnail preview */
+.menu__thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 11px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  will-change: transform, opacity;
+  box-shadow: 0 32px 106px rgba(0, 0, 0, 0.55);
+}
+
+.menu__thumb-slider {
+  position: relative;
+  width: 100%;
+}
+
+.menu__thumb-frame {
+  position: absolute;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111111;
+}
+
+@media (max-width: 767px) {
+  .menu__thumb { display: none; }
+}
+
+.menu__link[aria-current='page'] {
+  color: #ffffff;
+}
+
+.menu__link[aria-current='page'] .menu__subtitle {
+  color: rgba(251, 249, 249, 0.6);
+}
+
+.menu__link[aria-current='page'] .menu__subtitle::before {
+  content: '●';
+  margin-right: 8px;
+  font-size: 0.65em;
+  vertical-align: middle;
+}
+
+.menu__link-label {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* Karakter stagger: opacity + translateY, digerakkan GSAP */
+.menu__char {
+  display: inline-block;
+  white-space: pre;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.menu__subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(251, 249, 249, 0.3);
+  opacity: 0;
+}
+
+/* ---- Footer ---- */
+.menu__footer {
+  margin-top: auto;
+  padding-top: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  opacity: 0;
+}
+
+@media (min-width: 768px) {
+  .menu__footer {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-top: 53px;
+  }
+}
+
+.menu__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 27px;
+}
+
+.menu__socials a {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(251, 249, 249, 0.5);
+  transition: color 160ms ease, opacity 160ms ease;
+}
+
+.menu__socials:hover a:not(:hover),
+.menu__socials:focus-within a:not(:focus-visible) {
+  opacity: 0.3;
+}
+
+.menu__socials a:hover,
+.menu__socials a:focus-visible { color: #ffffff; }
+
+.menu__meta {
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(251, 249, 249, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu__layer,
+  .menu__panel { transition: none !important; }
+}

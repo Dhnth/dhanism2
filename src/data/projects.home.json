@@ -1,0 +1,144 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Visitrack",
+      "description": "Multi-tenant digital guest book system with QR verification, real-time monitoring, and exportable analytics.",
+      "image": "/img/project/visitrack.webp",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "MySQL",
+        "NextAuth.js",
+        "Pusher",
+        "Nodemailer",
+        "Framer Motion",
+        "Lucide React",
+        "ExcelJS",
+        "QRCode"
+      ],
+      "github": "https://github.com/Dhnth/VisiTrack",
+      "deploy": "https://getvisitrack.tech",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Ratan Bakery",
+      "description": "Full-stack bakery management platform with customer & admin portals, real-time delivery tracking, and interactive maps.",
+      "image": "/img/project/ratan-bakery.webp",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "MySQL",
+        "NextAuth.js",
+        "Pusher",
+        "Nodemailer",
+        "Framer Motion",
+        "Leaflet",
+        "ExcelJS",
+        "bcrypt"
+      ],
+      "github": "https://github.com/Dhnth/Ratan_Bakery",
+      "deploy": null,
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "MTK Academy",
+      "description": "Gamified math platform with real-time 1v1 duels, multiplayer battles, and role-based dashboards.",
+      "image": "/img/project/mtk-academy.webp",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Supabase",
+        "NextAuth.js",
+        "Pusher",
+        "Shadcn/UI",
+        "Lucide React",
+        "SheetJS (XLSX)"
+      ],
+      "github": "https://github.com/Dhnth/mtk-academy",
+      "deploy": "https://mtk-academy.vercel.app/",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "KRP Registration",
+      "description": "Registration web app built with custom PHP MVC, featuring session handling and Excel data export.",
+      "image": "/img/project/krp-registration.webp",
+      "techStack": [
+        "PHP",
+        "MySQL",
+        "Tailwind CSS",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PhpSpreadsheet",
+        "Composer"
+      ],
+      "github": "https://github.com/yourusername/digital-guestbook",
+      "deploy": "http://pendaftarankrp.gt.tc",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "Portfolio Website",
+      "description": "My previous personal portfolio — clean responsive design with animated UI elements and an interactive resume section.",
+      "image": "/img/project/portfolio-website.webp",
+      "techStack": [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Radix UI",
+        "Shadcn/UI",
+        "Lucide React",
+        "Framer Motion"
+      ],
+      "github": "https://github.com/Dhnth/PortfolioDhanis",
+      "deploy": "https://portfolio-dhanis.netlify.app",
+      "featured": false
+    },
+    {
+      "id": 8,
+      "title": "Parallax Landing Page",
+      "description": "A visually engaging landing page featuring smooth parallax scrolling and scroll-triggered animations, optimized exclusively for desktop viewing.",
+      "image": "/img/project/parallax-landing-page.webp",
+      "techStack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "AOS"
+      ],
+      "github": "https://github.com/Dhnth/tugasdhns",
+      "deploy": "https://dhnth.github.io/tugasdhns/",
+      "featured": false
+    },
+    {
+      "id": 15,
+      "title": "Smeatweet",
+      "description": "Digital school bulletin board (mading) with a smart moderation flow — clean text posts auto-publish, image posts need admin approval, and an admin-managed bad-word list keeps the community safe.",
+      "image": "/img/project/smeatweet.webp",
+      "techStack": [
+        "Laravel",
+        "PHP",
+        "Blade",
+        "Tailwind CSS",
+        "Alpine.js",
+        "MySQL",
+        "Vite",
+        "Laravel Fortify"
+      ],
+      "github": "https://github.com/Dhnth/smeatweet",
+      "deploy": null,
+      "featured": true
+    }
+  ]
+}

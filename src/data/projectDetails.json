@@ -1,0 +1,618 @@
+{
+  "projects": [
+    {
+      "id": "01",
+      "title": "Visitrack",
+      "image": "/img/project/visitrack.webp",
+      "type": "solo",
+      "role": "Full-Stack Developer",
+      "overview": "VisiTrack is a sophisticated, multi-tenant digital guest book system built for modern institutions. One deployment serves many organizations — each gets its own URL slug, custom branding, and fully isolated data. It streamlines visitor management through automated check-ins, QR code verification, photo validation, and real-time monitoring.",
+      "problem": "Traditional paper guest books are slow, easy to forge, and offer zero visibility for management. Institutions had no way to know who was on-site right now, who had checked out, or how visitor traffic changed over time.",
+      "solution": "A SaaS-style platform where any institution can onboard its own branded instance. Visitors check in by scanning a QR code, submitting their data plus a mandatory selfie for validation. Officers validate in real time, and admins get live dashboards, audit trails, and exportable analytics.",
+      "keyFeatures": [
+        "Multi-tenant architecture with unique URL slugs and isolated data",
+        "5-role RBAC: Superadmin, Admin, PPID, Petugas (officer), Guest",
+        "QR check-in with dynamic and static codes",
+        "Mandatory photo validation for secure visits",
+        "Real-time dashboard and notifications via Pusher",
+        "Exportable analytics reports to Excel (.xlsx)",
+        "Full activity-log audit trail",
+        "Automated SQL database backups (node-cron)"
+      ],
+      "techDecisions": [
+        "Next.js App Router with dynamic [slug] routes to power multi-tenancy",
+        "Edge middleware for fast role-based redirects and tenant protection",
+        "MySQL with strict tenant filtering in every query for data isolation",
+        "Pusher for real-time updates without managing WebSocket infrastructure",
+        "Local file storage for visitor photos"
+      ],
+      "challenges": [
+        "Guaranteeing tenant data isolation across every database query",
+        "Splitting RBAC logic between edge middleware and API routes",
+        "Designing a check-in flow that is fast for guests yet secure for institutions"
+      ],
+      "highlights": [
+        "Single deployment serving multiple institutions",
+        "5-role RBAC implemented end-to-end",
+        "Real-time visitor monitoring with automated backups"
+      ],
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "MySQL",
+        "NextAuth.js",
+        "Pusher",
+        "Nodemailer",
+        "Framer Motion",
+        "Lucide React",
+        "ExcelJS",
+        "QRCode"
+      ],
+      "github": "https://github.com/Dhnth/VisiTrack",
+      "deploy": "https://getvisitrack.tech"
+    },
+    {
+      "id": "02",
+      "title": "Ratan Bakery",
+      "image": "/img/project/ratan-bakery.webp",
+      "type": "solo",
+      "role": "Full-Stack Developer",
+      "overview": "Ratan Bakery is a comprehensive full-stack web platform that manages daily bakery operations. It ships two distinct portals — one for customers, one for admins — covering everything from product browsing and ordering to real-time delivery tracking and business data management.",
+      "problem": "Bakery operations were scattered across phone calls, notes, and spreadsheets. Orders and deliveries had no live visibility, and business data was painful to consolidate or export.",
+      "solution": "A unified platform: customers browse products, place orders, and follow deliveries in real time on an interactive map. Admins manage products, users, orders, and export business data to Excel — all with email notifications and live updates.",
+      "keyFeatures": [
+        "Separate customer and admin portals with role-based access",
+        "Secure authentication, registration, and password recovery (NextAuth + bcrypt)",
+        "Real-time order notifications via Pusher",
+        "Interactive Leaflet maps with delivery routing",
+        "Excel export of business data (exceljs)",
+        "Automated email notifications via nodemailer",
+        "Modern UI with Mantine components and Framer Motion animations"
+      ],
+      "techDecisions": [
+        "Next.js App Router with dedicated /admin and /customer routes",
+        "React Query for server-state management and caching",
+        "React Hook Form + Zod for robust form validation",
+        "Leaflet with routing machine for delivery optimization"
+      ],
+      "challenges": [
+        "Integrating interactive map routing into the delivery flow",
+        "Keeping order state in sync across customers and admins in real time"
+      ],
+      "highlights": [
+        "Two full portals in one deployment",
+        "Real-time delivery tracking on interactive maps",
+        "Comprehensive data export tooling"
+      ],
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "MySQL",
+        "NextAuth.js",
+        "Pusher",
+        "Nodemailer",
+        "Framer Motion",
+        "Leaflet",
+        "ExcelJS",
+        "bcrypt"
+      ],
+      "github": "https://github.com/Dhnth/Ratan_Bakery",
+      "deploy": null
+    },
+    {
+      "id": "03",
+      "title": "MTK Academy",
+      "image": "/img/project/mtk-academy.webp",
+      "type": "solo",
+      "role": "Full-Stack Developer",
+      "overview": "MTK Academy is a gamified math learning platform. Students don't just solve exercises — they duel in real-time 1v1 battles, compete on leaderboards, and climb a multiplayer ladder, while teachers and school staff get dashboards to monitor progress.",
+      "problem": "Math practice is repetitive and easy to abandon. Teachers had no convenient way to see which students were struggling, and reporting results meant manual spreadsheet work.",
+      "solution": "Turn practice into competition. Real-time duels and leaderboards keep students engaged, while role-based dashboards let teachers monitor performance and secretaries export clean Excel reports.",
+      "keyFeatures": [
+        "Real-time 1v1 math duels and multiplayer battles",
+        "Leaderboards to drive engagement",
+        "Role-based dashboards for students, teachers, and secretaries",
+        "Teacher monitoring of student progress",
+        "Excel reporting via SheetJS",
+        "Custom sound effects and secure authentication"
+      ],
+      "techDecisions": [
+        "Supabase (PostgreSQL) for database and real-time sync",
+        "Pusher for low-latency duel state",
+        "shadcn/ui component system on Tailwind",
+        "NextAuth.js for authentication"
+      ],
+      "challenges": [
+        "Synchronizing real-time duel state between two players",
+        "Designing leaderboard integrity under concurrent updates"
+      ],
+      "highlights": [
+        "Competitive multiplayer math gameplay",
+        "Three-tier role dashboards with reporting"
+      ],
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Supabase",
+        "NextAuth.js",
+        "Pusher",
+        "Shadcn/UI",
+        "Lucide React",
+        "SheetJS (XLSX)"
+      ],
+      "github": "https://github.com/Dhnth/mtk-academy",
+      "deploy": "https://mtk-academy.vercel.app/"
+    },
+    {
+      "id": "04",
+      "title": "KRP Registration",
+      "image": "/img/project/krp-registration.webp",
+      "type": "solo",
+      "role": "Full-Stack Developer",
+      "overview": "KRP Registration is a web application built on a custom PHP MVC architecture to handle registrations for the KRP youth library community. It was deliberately built without a framework to master the fundamentals.",
+      "problem": "Community registrations were handled manually, making data slow to collect, hard to search, and difficult to export.",
+      "solution": "A purpose-built registration system with native PHP routing, database management, and session handling, wrapped in a clean Tailwind CSS interface with PhpSpreadsheet-powered data export.",
+      "keyFeatures": [
+        "Custom PHP MVC architecture with native routing",
+        "Database management and session handling",
+        "Responsive Tailwind CSS UI",
+        "Excel data export via PhpSpreadsheet"
+      ],
+      "techDecisions": [
+        "Hand-rolled MVC instead of a framework to deepen PHP fundamentals",
+        "Composer for dependency management",
+        "PhpSpreadsheet for professional data exports"
+      ],
+      "challenges": [
+        "Building a maintainable MVC router and structure from scratch"
+      ],
+      "highlights": [
+        "Framework-free PHP MVC implementation",
+        "Streamlined community registration flow"
+      ],
+      "techStack": [
+        "PHP",
+        "MySQL",
+        "Tailwind CSS",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PhpSpreadsheet",
+        "Composer"
+      ],
+      "github": "https://github.com/yourusername/digital-guestbook",
+      "deploy": "http://pendaftarankrp.gt.tc"
+    },
+    {
+      "id": "05",
+      "title": "Buku Tamu Simple",
+      "image": "/img/project/buku-tamu-simple.webp",
+      "type": "solo",
+      "role": "Full-Stack Developer",
+      "overview": "Buku Tamu Simple is a single-page digital guest book for managing visitor entries, featuring QR code generation and scanning plus Excel import/export over a Supabase backend.",
+      "problem": "Small institutions needed a lightweight digital guest book without the overhead of a large system.",
+      "solution": "A fast, focused single-page app: generate and scan QR codes for check-ins, manage visitor entries, and move data in and out of Excel.",
+      "keyFeatures": [
+        "QR code generation and scanning",
+        "Excel import and export",
+        "Supabase-backed data and authentication",
+        "Modern Vite + React frontend"
+      ],
+      "techDecisions": [
+        "Vite + React + TypeScript for a lean build",
+        "Supabase for auth and database",
+        "QRCode React and ExcelJS for the core flows"
+      ],
+      "challenges": [
+        "Keeping the single-page flow simple while covering QR and Excel paths"
+      ],
+      "highlights": [
+        "Fully functional QR check-in loop",
+        "Bidirectional Excel sync"
+      ],
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Supabase",
+        "React Router DOM",
+        "Lucide React",
+        "ExcelJS",
+        "QRCode React"
+      ],
+      "github": "https://github.com/Dhnth/buku_tamu_simple",
+      "deploy": "https://perpussmk1banjar.netlify.app/tamu"
+    },
+    {
+      "id": "06",
+      "title": "Portfolio Website",
+      "image": "/img/project/portfolio-website.webp",
+      "type": "solo",
+      "role": "Developer & Designer",
+      "overview": "My previous personal portfolio, built before the current version of this site. It demonstrates a clean, responsive design language with animated UI elements and an interactive resume section.",
+      "problem": "A developer needs a place to present work — but most templates look identical. I wanted a portfolio that felt personal and interactive.",
+      "solution": "A Next.js portfolio with animated UI, a curated project showcase, and an interactive resume section for skills and experience.",
+      "keyFeatures": [
+        "Clean, responsive layout",
+        "Animated UI elements",
+        "Interactive resume and project sections"
+      ],
+      "techDecisions": [
+        "Next.js for performance and SEO",
+        "shadcn/ui with Radix primitives",
+        "Framer Motion for interaction polish"
+      ],
+      "challenges": [
+        "Balancing animation richness with load performance"
+      ],
+      "highlights": [
+        "First fully designed personal brand site",
+        "Foundation for the current portfolio"
+      ],
+      "techStack": [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Radix UI",
+        "Shadcn/UI",
+        "Lucide React",
+        "Framer Motion"
+      ],
+      "github": "https://github.com/Dhnth/PortfolioDhanis",
+      "deploy": "https://portfolio-dhanis.netlify.app"
+    },
+    {
+      "id": "07",
+      "title": "Student List",
+      "image": "/img/project/student-list.webp",
+      "type": "solo",
+      "role": "Full-Stack Developer",
+      "overview": "A desktop-oriented web application for managing student attendance. It combines login authentication with full CRUD operations and a data display optimized for desktop workflows.",
+      "problem": "School staff needed a simple, reliable way to record and manage student attendance records without spreadsheet chaos.",
+      "solution": "A classic PHP + MySQL web app with authenticated access, CRUD for attendance data, and a clean desktop-first interface.",
+      "keyFeatures": [
+        "Login authentication",
+        "Full CRUD for attendance records",
+        "Desktop-optimized data display",
+        "Excel export via PhpSpreadsheet"
+      ],
+      "techDecisions": [
+        "Plain PHP + MySQL for simplicity",
+        "jQuery for DOM interactions",
+        "PhpSpreadsheet for reporting"
+      ],
+      "challenges": [
+        "Designing CRUD flows that stay fast on desktop screens"
+      ],
+      "highlights": [
+        "Complete authenticated CRUD application"
+      ],
+      "techStack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "PhpSpreadsheet",
+        "jQuery"
+      ],
+      "github": "https://github.com/Dhnth/daftarMurid",
+      "deploy": "https://yourstudentlist.gt.tc/"
+    },
+    {
+      "id": "08",
+      "title": "Parallax Landing Page",
+      "image": "/img/project/parallax-landing-page.webp",
+      "type": "solo",
+      "role": "Frontend Developer",
+      "overview": "A visually engaging landing page built around smooth parallax scrolling and scroll-triggered animations, optimized exclusively for desktop viewing.",
+      "problem": "Static landing pages feel flat. I wanted to explore depth and motion as storytelling devices.",
+      "solution": "A focused experiment in scroll-driven design: layered parallax movement and AOS scroll-triggered reveals.",
+      "keyFeatures": [
+        "Smooth parallax scrolling",
+        "Scroll-triggered animations",
+        "Desktop-first visual design"
+      ],
+      "techDecisions": [
+        "Vanilla HTML/CSS/JS with the AOS library",
+        "Parallax layers driven by scroll position"
+      ],
+      "challenges": [
+        "Keeping parallax buttery on desktop hardware"
+      ],
+      "highlights": [
+        "Pure frontend animation exploration"
+      ],
+      "techStack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "AOS"
+      ],
+      "github": "https://github.com/Dhnth/tugasdhns",
+      "deploy": "https://dhnth.github.io/tugasdhns/"
+    },
+    {
+      "id": "09",
+      "title": "Simple Landing Page",
+      "image": "/img/project/simple-landing-page.webp",
+      "type": "solo",
+      "role": "Frontend Developer",
+      "overview": "A fully responsive landing page built from scratch that adapts across desktop and tablet screens, with interactive elements and scroll animations.",
+      "problem": "A project to prove fundamentals: build a polished, responsive page with zero frameworks.",
+      "solution": "Hand-crafted HTML/CSS/JavaScript with AOS scroll animations and careful breakpoint work.",
+      "keyFeatures": [
+        "Fully responsive layout",
+        "Interactive elements",
+        "Scroll animations"
+      ],
+      "techDecisions": [
+        "No framework — pure HTML, CSS, and JavaScript",
+        "AOS for scroll-reveal polish"
+      ],
+      "challenges": [
+        "Responsive behavior without a utility framework"
+      ],
+      "highlights": [
+        "Framework-free responsive build"
+      ],
+      "techStack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "AOS"
+      ],
+      "github": "https://github.com/Dhnth/CookBookKu",
+      "deploy": "https://cookbookku.netlify.app/"
+    },
+    {
+      "id": "10",
+      "title": "Literasi KRP",
+      "image": "/img/project/literasi-krp.webp",
+      "type": "solo",
+      "role": "Full-Stack Developer",
+      "overview": "Literasi KRP is an interactive literacy event platform: participants register through a public form, admins manage everything from a dashboard, and a Gacha system randomly selects winners with time-range filters.",
+      "problem": "A school literacy event needed participant registration, winner selection, and reporting — all of which were previously manual and slow.",
+      "solution": "A complete event platform: public registration form with open/close control, an admin dashboard with filter/search and lazy loading, professional styled Excel exports, a fair Gacha winner picker, and a countdown waiting page when the form closes.",
+      "keyFeatures": [
+        "Public participant registration form",
+        "Admin dashboard with filter, search, and lazy loading",
+        "Styled Excel export per class (xlsx-js-style)",
+        "Gacha winner selection with WIB time-range filters",
+        "Form open/close control with countdown waiting page",
+        "Password-protected admin login (Supabase Auth)"
+      ],
+      "techDecisions": [
+        "Next.js 14 + TypeScript with Supabase (PostgreSQL + RLS)",
+        "xlsx-js-style for professionally formatted exports",
+        "shadcn/ui components and Framer Motion animations"
+      ],
+      "challenges": [
+        "Writing Supabase RLS policies that allow public inserts but protect admin data",
+        "Handling WIB timezone across gacha filters",
+        "Freezing header, zebra stripes, and border styling in exported Excel"
+      ],
+      "highlights": [
+        "Fair random Gacha with time filters",
+        "Production-grade Excel export styling",
+        "Full event lifecycle control from a dashboard"
+      ],
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "NextAuth.js",
+        "Shadcn/UI",
+        "Lucide React",
+        "Framer Motion",
+        "xlsx-js-style"
+      ],
+      "github": "https://github.com/Dhnth/pekasi",
+      "deploy": "https://pekasi.vercel.app/"
+    },
+    {
+      "id": "11",
+      "title": "Siswa Pintar",
+      "image": "/img/project/siswa-pintar.webp",
+      "type": "solo",
+      "role": "Developer",
+      "overview": "SiswaPintar is a study platform containing exam material outlines (kisi-kisi) and answer keys, organized by subject to help students prepare efficiently before tests.",
+      "problem": "Students scattered study materials across files and messages, making exam preparation disorganized.",
+      "solution": "A simple, navigable study site where materials and answer keys are structured by subject for fast access.",
+      "keyFeatures": [
+        "Organized subject materials",
+        "Structured learning content and answer keys",
+        "Easy-to-navigate study guides"
+      ],
+      "techDecisions": [
+        "React + Vite for a lightweight, fast static experience",
+        "ESLint for code quality"
+      ],
+      "challenges": [
+        "Information architecture that makes study content instantly findable"
+      ],
+      "highlights": [
+        "Focused, content-first study tool"
+      ],
+      "techStack": [
+        "React",
+        "JavaScript",
+        "Vite",
+        "CSS",
+        "ESLint"
+      ],
+      "github": "https://github.com/Dhnth/SiswaPintar",
+      "deploy": "https://siswapintar.vercel.app/"
+    },
+    {
+      "id": "12",
+      "title": "Woodland Guardian",
+      "image": "/img/project/woodland-guardian.webp",
+      "type": "solo",
+      "role": "Game Developer",
+      "overview": "Woodland Guardian is a 2D action-adventure game built with Unity: you play the forest's last protector, fighting through six stages with a three-hit combo system and perfectly timed parries. A school PPLG project, released on itch.io.",
+      "problem": "A game jam-style brief: build a complete, playable action game with real combat depth, not just a tech demo.",
+      "solution": "A full 2D action-adventure with six handcrafted stages, combo and parry combat, story moments that unlock at stages 1, 3, and 5, and a final ending after stage 6 — with 16-bit pixel art and a haunting woodland atmosphere.",
+      "keyFeatures": [
+        "Six challenging stages with a final boss ending",
+        "Three-hit combo attack system and parry timing",
+        "Story moments unlocking at stages 1, 3, and 5",
+        "16-bit pixel art visuals",
+        "Full mobile support (double-tap to run) and keyboard/mouse controls",
+        "WebGL build playable directly in the browser"
+      ],
+      "techDecisions": [
+        "Unity with WebGL export",
+        "Responsive touch and keyboard control schemes"
+      ],
+      "challenges": [
+        "Balancing combat feel (combos and parry windows)",
+        "Optimizing the WebGL build for browser play"
+      ],
+      "highlights": [
+        "Released, fully playable game",
+        "Complete combat loop: combo, parry, survive"
+      ],
+      "techStack": [
+        "Unity",
+        "C#"
+      ],
+      "github": null,
+      "deploy": "https://pplgsmknesaba.itch.io/woodland-guardian/"
+    },
+    {
+      "id": "13",
+      "title": "Riloka",
+      "image": "/img/project/riloka.webp",
+      "type": "team",
+      "teamRole": "Frontend Developer",
+      "contribution": "Built the main UMKM listing page, the product detail page, and the login page. Implemented responsive and interactive UI/UX designs across the platform.",
+      "overview": "Riloka is a platform that showcases local Indonesian MSMEs (Usaha Mikro, Kecil, dan Menengah), making it easy for people to discover local food and businesses while supporting the local economy.",
+      "problem": "Local businesses are hard to discover — there was no simple, modern way to browse nearby MSMEs and their products.",
+      "solution": "A clean discovery platform with a home page, UMKM listings, detail pages, and an about page, designed to be fast and accessible.",
+      "keyFeatures": [
+        "Home page and UMKM listing",
+        "Product/UMKM detail pages",
+        "About page",
+        "Responsive, interactive UI/UX"
+      ],
+      "techDecisions": [
+        "Next.js + Tailwind CSS for fast, styled pages",
+        "Component-based React structure shared across the team"
+      ],
+      "challenges": [
+        "Coordinating UI/UX work across a team codebase"
+      ],
+      "highlights": [
+        "Team-built platform for local economic discovery"
+      ],
+      "techStack": [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "Tailwind CSS"
+      ],
+      "github": "https://github.com/mwhehe30/Riloka",
+      "deploy": "https://rilokaa.vercel.app/"
+    },
+    {
+      "id": "14",
+      "title": "GapS",
+      "image": "/img/project/gaps.webp",
+      "type": "team",
+      "teamRole": "Project Manager & Frontend Developer",
+      "contribution": "Managed the project and built frontend components. Implemented responsive and interactive UI/UX designs, and built the forgot-password page with email-based password reset functionality.",
+      "overview": "GapS is a skill gap tracker: users compare their current skills against the requirements of a target job role, see exactly where the gaps are, and get a personalized learning roadmap to close them.",
+      "problem": "Career changers and students don't know which skills a job actually requires or where they fall short — job descriptions list skills, but no one maps them to you.",
+      "solution": "A dashboard-driven app with authentication, skill-gap analytics (mastered vs. gap, job-role comparison), and an auto-generated, phase-based learning roadmap.",
+      "keyFeatures": [
+        "Auth with Supabase (login, register, protected routes)",
+        "Skill gap analytics and job-role comparison",
+        "Personalized roadmap generation with phase tracking",
+        "Profile with target role and current skills",
+        "Forgot-password flow with email-based reset"
+      ],
+      "techDecisions": [
+        "Next.js 16 + React 19 + Tailwind CSS 4",
+        "Supabase Auth with middleware-protected routes",
+        "REST backend consumed through a typed API client"
+      ],
+      "challenges": [
+        "Mapping raw skill data into a clear gap analysis",
+        "Generating roadmaps that feel personal, not generic"
+      ],
+      "highlights": [
+        "From job requirements to a concrete learning path",
+        "Team-delivered product with auth, analytics, and roadmap"
+      ],
+      "techStack": [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Lucide React"
+      ],
+      "github": "https://github.com/mwhehe30/gaps",
+      "deploy": "gap-s.vercel.app"
+    },
+    {
+      "id": "15",
+      "title": "Smeatweet",
+      "image": "/img/project/smeatweet.webp",
+      "type": "solo",
+      "role": "Developer",
+      "overview": "Smeatweet is a digital school bulletin board (mading) that turns scattered paper notices and group-chat broadcasts into one moderated social feed. Students share announcements, and a layered moderation flow decides what goes live instantly and what needs an admin's review.",
+      "problem": "School announcements lived everywhere — paper notice boards, group chats, and class broadcasts — with no central place to read them and no way to keep content organized and safe.",
+      "solution": "A single moderated feed where clean text-only posts are published instantly after passing a configurable bad-word filter, while image posts enter an admin approval queue. Admins manage the banned-word list, review reports, and hold or reject content.",
+      "keyFeatures": [
+        "Smart moderation: clean text-only posts auto-publish, image posts wait for admin approval",
+        "Admin-managed bad-word list — adding a word retroactively rejects matching posts, removing one restores them",
+        "Social feed with infinite scroll, categories, search, likes, comments, and follows",
+        "Report system with auto-hold threshold and one-click 'add banned word from report'",
+        "Multi-image upload (up to 4) with live previews",
+        "In-app notifications and share to WhatsApp, Telegram, X, and Facebook",
+        "Student and admin profiles with avatars, edit profile, and per-post status tabs",
+        "Admin panel: dashboard, posts, approvals, reports, moderation settings, user blacklist"
+      ],
+      "techDecisions": [
+        "Laravel + Blade with Tailwind CSS 4 for fast, server-rendered pages",
+        "Alpine.js for lightweight client interactivity — modals, live previews, infinite scroll",
+        "MySQL relational schema for posts, comments, likes, follows, reports, and notifications",
+        "Laravel Fortify for authentication and session security"
+      ],
+      "challenges": [
+        "Balancing instant publishing with community safety — solved with a layered moderation flow",
+        "Keeping moderation retroactive: new bad words must re-scan already-published posts",
+        "Building a social-app-grade UI (mobile bottom nav, animations) inside a Laravel/Blade stack"
+      ],
+      "highlights": [
+        "A moderation system that learns from reports — admins turn reported posts into new bad words",
+        "From a plain notice board to a Threads-style feed for a school community"
+      ],
+      "techStack": [
+        "Laravel",
+        "PHP",
+        "Blade",
+        "Tailwind CSS",
+        "Alpine.js",
+        "MySQL",
+        "Vite",
+        "Laravel Fortify"
+      ],
+      "github": "https://github.com/Dhnth/smeatweet",
+      "deploy": null
+    }
+  ]
+}
