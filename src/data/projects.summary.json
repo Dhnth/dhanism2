@@ -47,26 +47,22 @@
       "image": "/img/project/ratan-bakery.webp"
     },
     {
-      "id": "03",
-      "title": "MTK Academy",
+      "id": "16",
+      "title": "RPLBox",
       "role": "Full-Stack Developer",
-      "description": "Gamified math platform with real-time 1v1 duels, multiplayer battles, and role-based dashboards.",
+      "description": "Online 4-cut browser photobooth with 15 frames, custom real-time Canvas chroma key, camera/upload modes, and full-res PNG or A6 PDF export.",
       "techStack": [
         "Next.js",
         "React",
         "TypeScript",
         "Tailwind CSS",
-        "PostgreSQL",
-        "Supabase",
-        "NextAuth.js",
-        "Pusher",
-        "Shadcn/UI",
-        "Lucide React",
-        "SheetJS (XLSX)"
+        "Sharp",
+        "Canvas API",
+        "jsPDF"
       ],
-      "github": "https://github.com/Dhnth/mtk-academy",
-      "deploy": "https://mtk-academy.vercel.app/",
-      "image": "/img/project/mtk-academy.webp"
+      "github": "https://github.com/Dhnth/Photoboth",
+      "deploy": "https://rplbox.vercel.app",
+      "image": "/img/project/rplbox.webp"
     }
   ]
 }

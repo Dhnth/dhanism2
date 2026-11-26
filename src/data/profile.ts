@@ -180,7 +180,7 @@ export const ACADEMIC_HIGHLIGHT = {
 } as const;
 
 export const STATS: Stat[] = [
-  { value: '15', label: 'Certificates' },
+  { value: '16', label: 'Certificates' },
   { value: '03', label: 'Featured Projects' },
   { value: '14', label: 'Skills Tracked' },
   { value: '01', label: 'Competition Finalist' },

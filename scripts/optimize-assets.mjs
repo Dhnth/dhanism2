@@ -37,6 +37,7 @@ const PROJECT_SLUGS = {
   riloka: 'riloka',
   GapS: 'gaps',
   smeatweet: 'smeatweet',
+  rplbox: 'rplbox',
 };
 
 export function slugify(value) {

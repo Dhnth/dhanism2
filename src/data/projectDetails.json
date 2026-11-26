@@ -613,6 +613,52 @@
       ],
       "github": "https://github.com/Dhnth/smeatweet",
       "deploy": null
+    },
+    {
+      "id": "16",
+      "title": "RPLBox",
+      "image": "/img/project/rplbox.webp",
+      "type": "solo",
+      "role": "Full-Stack Developer",
+      "overview": "RPLBox is an online 4-cut photobooth that runs entirely in the browser with zero installation. Users capture four poses via webcam or upload existing photos, pick from 15 themed frames, optionally enable real-time Canvas chroma key for green screen backgrounds, customize frame colors and filters, and download full-resolution PNG strips or print-ready A6 PDFs.",
+      "problem": "Physical photobooths are expensive and tied to specific events, while online alternatives often lock basic frames behind paywalls, require logins, or upload private user photos to remote servers.",
+      "solution": "A privacy-first, client-side photobooth built on Canvas API with an automated Sharp build pipeline. Photos stay in the browser — from real-time RGB-to-HSV green screen removal and per-slot retakes to strip compositing, localStorage gallery persistence, and one-click PNG/PDF downloads.",
+      "keyFeatures": [
+        "Custom real-time chroma key (RGB-to-HSV green detection, feathering, and spill reduction) without external libraries",
+        "15 curated 4-cut templates with automated build-time slot detection and lightweight 360px WebP thumbnails",
+        "Dual input modes: live webcam with 3/5/10s timer & flip, or file upload, drag-and-drop, and Ctrl+V paste",
+        "Per-slot retake or replacement without restarting the whole 4-photo session, plus automatic camera shutoff after 4/4",
+        "6 frame background colors and 6 post-chroma-key color filters applied cleanly on Canvas",
+        "Full-resolution PNG download, print-ready A6 PDF export (jsPDF), and Web Share API support",
+        "Client-side localStorage gallery with explicit quota management and optional Sharp server-side /api/render endpoint"
+      ],
+      "techDecisions": [
+        "Next.js 16 (App Router) with React 19, TypeScript, and Tailwind CSS v4",
+        "Custom Canvas ImageData chroma key algorithm in lib/chromaKey.ts instead of heavy WebGL dependencies",
+        "Build-time Sharp pipeline (scripts/run-all.ts) with HSV row/column projection and flat-area fallback to detect slots and carve transparent PNG cutouts",
+        "Static slots.json import and lazy-loaded WebP thumbnails so full-res frames are only fetched when selected"
+      ],
+      "challenges": [
+        "Detecting photo slots accurately even when frame ornaments touch slot edges or when templates use solid white/black placeholders instead of green screen",
+        "Keeping real-time green screen removal smooth on live camera feeds while avoiding green edge halos via feathering and spill reduction",
+        "Handling localStorage 5–10 MB quota limits cleanly by storing compressed JPEG gallery copies and evicting oldest strips gracefully"
+      ],
+      "highlights": [
+        "100% browser-based photo processing with zero forced uploads",
+        "Custom RGB-to-HSV chroma key & automated Sharp template pipeline",
+        "Instant PNG and print-ready A6 PDF strip output"
+      ],
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Sharp",
+        "Canvas API",
+        "jsPDF"
+      ],
+      "github": "https://github.com/Dhnth/Photoboth",
+      "deploy": "https://rplbox.vercel.app"
     }
   ]
 }

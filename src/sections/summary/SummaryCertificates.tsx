@@ -97,7 +97,7 @@ export function SummaryCertificates() {
             className="mt-4 font-serif leading-tight tracking-tight text-paper"
             style={{ fontSize: 'clamp(2rem, 4vw, 3.25rem)', fontWeight: 400 }}
           >
-            15 credentials.
+            {certificates.length} credentials.
           </h2>
         </Reveal>
 
@@ -109,10 +109,14 @@ export function SummaryCertificates() {
           <Reveal stagger as="ul" className="flex flex-col border-t border-paper/10">
             {certificates.map((cert, i) => (
               <li key={cert.id}>
-                <div
-                  className="group flex flex-col gap-3 border-b border-paper/10 py-5 transition-colors duration-200 hover:bg-paper/[0.03] sm:flex-row sm:items-center sm:justify-between sm:gap-6"
+                <a
+                  href={cert.pdf}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex cursor-pointer items-center justify-between gap-4 border-b border-paper/10 py-5 transition-colors duration-200 hover:bg-paper/[0.03] sm:gap-6"
                   onMouseEnter={() => setHovered(i)}
                   onMouseLeave={() => setHovered(null)}
+                  aria-label={`View credential PDF: ${cert.title}`}
                 >
                   <div className="flex min-w-0 items-center gap-5">
                     <span className="label-mono shrink-0 text-paper/60">{cert.id}</span>
@@ -143,27 +147,13 @@ export function SummaryCertificates() {
                     </div>
                   </div>
 
-                  <div className="flex shrink-0 items-center gap-4 self-start sm:self-center">
-                    <a
-                      href={cert.preview}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="label-mono-sm flex cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
-                      aria-label={`Preview: ${cert.title}`}
-                    >
-                      Preview <ArrowUpRight className="h-3 w-3" />
-                    </a>
-                    <a
-                      href={cert.pdf}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="label-mono-sm flex cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
-                      aria-label={`PDF: ${cert.title}`}
-                    >
-                      PDF <ArrowUpRight className="h-3 w-3" />
-                    </a>
-                  </div>
-                </div>
+                  <span
+                    aria-hidden="true"
+                    className="shrink-0 text-paper/55 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-paper"
+                  >
+                    <ArrowUpRight className="h-4 w-4" />
+                  </span>
+                </a>
               </li>
             ))}
           </Reveal>

@@ -11,12 +11,12 @@ const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, 'src/data');
 
 const EXPECTED = {
-  'projects.home.json': 7,
-  'projects.about.json': 15,
+  'projects.home.json': 8,
+  'projects.about.json': 16,
   'projects.summary.json': 3,
-  'projectDetails.json': 15,
+  'projectDetails.json': 16,
   'certificates.home.json': 7,
-  'certificates.summary.json': 15,
+  'certificates.summary.json': 16,
 };
 
 const errors = [];

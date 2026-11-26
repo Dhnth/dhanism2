@@ -269,6 +269,23 @@
       ],
       "github": "https://github.com/Dhnth/smeatweet",
       "deploy": null
+    },
+    {
+      "id": "16",
+      "title": "RPLBox",
+      "image": "/img/project/rplbox.webp",
+      "description": "RPLBox is an online 4-cut browser photobooth featuring 15 curated frames, optional real-time Canvas chroma key (green screen removal), camera capture or photo upload, 6 frame colors and filters, and instant full-resolution PNG, print-ready A6 PDF, and localStorage gallery support.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Sharp",
+        "Canvas API",
+        "jsPDF"
+      ],
+      "github": "https://github.com/Dhnth/Photoboth",
+      "deploy": "https://rplbox.vercel.app"
     }
   ],
   "outro": {

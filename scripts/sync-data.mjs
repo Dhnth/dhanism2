@@ -37,6 +37,7 @@ const PROJECT_IMAGE_BY_TITLE = {
   Riloka: '/img/project/riloka.webp',
   GapS: '/img/project/gaps.webp',
   Smeatweet: '/img/project/smeatweet.webp',
+  RPLBox: '/img/project/rplbox.webp',
 };
 
 function normalizeProject(project) {

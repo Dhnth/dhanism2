@@ -133,5 +133,14 @@
     "year": "2026",
     "pdf": "/certificates/upi.webp",
     "preview": "/preview/upi.webp"
+  },
+  {
+    "id": "16",
+    "title": "Samsung Innovation Campus Stage 1 — Python Programming",
+    "issuer": "PT Samsung Electronics Indonesia",
+    "skills": "Python, Generative AI, Control Flow, Functions, File Handling & CSV",
+    "year": "2026",
+    "pdf": "/certificates/sicstage1.pdf",
+    "preview": "/preview/sicstage1.webp"
   }
 ]

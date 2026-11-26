@@ -14,6 +14,7 @@ const projectItems: ProjectsGridItem[] = [
   { link: '/projects/06', text: 'Portfolio Website', image: '/img/project/portfolio-website.webp', year: '2024' },
   { link: '/projects/08', text: 'Parallax Landing Page', image: '/img/project/parallax-landing-page.webp', year: '2024' },
   { link: '/projects/15', text: 'Smeatweet', image: '/img/project/smeatweet.webp', year: '2024' },
+  { link: '/projects/16', text: 'RPLBox', image: '/img/project/rplbox.webp', year: '2026' },
 ];
 
 // 2. Dataset demo (placeholder) - gambar lokal dioptimalkan
@@ -77,7 +78,7 @@ export function TestPage() {
                   : 'text-ink/60 hover:text-ink'
               }`}
             >
-              Project Saya (7)
+              Project Saya ({projectItems.length})
             </button>
             <button
               onClick={() => setActiveDataset('demo')}
