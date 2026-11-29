@@ -72,20 +72,20 @@ export function TestPage() {
           <div className="flex items-center gap-1 self-start rounded border border-line bg-surface p-1 sm:self-auto">
             <button
               onClick={() => setActiveDataset('projects')}
-              className={`label-mono-sm cursor-pointer px-3 py-1.5 transition-colors ${
+              className={`label-mono-sm cursor-pointer px-3 py-1.5 transition-[background-color,color,transform] duration-200 hover:-translate-y-0.5 ${
                 activeDataset === 'projects'
-                  ? 'bg-ink font-semibold text-paper shadow-sm'
-                  : 'text-ink/60 hover:text-ink'
+                  ? 'bg-ink font-semibold text-paper shadow-sm hover:bg-ink/90'
+                  : 'text-ink/60 hover:bg-ink/5 hover:text-ink'
               }`}
             >
               Project Saya ({projectItems.length})
             </button>
             <button
               onClick={() => setActiveDataset('demo')}
-              className={`label-mono-sm cursor-pointer px-3 py-1.5 transition-colors ${
+              className={`label-mono-sm cursor-pointer px-3 py-1.5 transition-[background-color,color,transform] duration-200 hover:-translate-y-0.5 ${
                 activeDataset === 'demo'
-                  ? 'bg-ink font-semibold text-paper shadow-sm'
-                  : 'text-ink/60 hover:text-ink'
+                  ? 'bg-ink font-semibold text-paper shadow-sm hover:bg-ink/90'
+                  : 'text-ink/60 hover:bg-ink/5 hover:text-ink'
               }`}
             >
               Demo (4)
@@ -110,11 +110,11 @@ export function TestPage() {
         <div className="flex flex-col gap-4 border-t border-line pt-6 text-xs text-ink/60 sm:flex-row sm:items-center sm:justify-between">
           <p>Scroll untuk melebarkan tiap baris. Klik kartu untuk masuk ke case study.</p>
           <div className="flex items-center gap-4">
-            <TransitionLink to="/" className="interactive-hover flex items-center gap-1 text-ink hover:underline">
-              Kembali ke Home <ArrowRight className="h-3 w-3" />
+            <TransitionLink to="/" className="group interactive-hover flex items-center gap-1 text-ink hover:underline">
+              Kembali ke Home <ArrowRight className="btn-arrow h-3 w-3" />
             </TransitionLink>
-            <TransitionLink to="/about" className="interactive-hover flex items-center gap-1 text-ink hover:underline">
-              About <ArrowUpRight className="h-3 w-3" />
+            <TransitionLink to="/about" className="group interactive-hover flex items-center gap-1 text-ink hover:underline">
+              About <ArrowUpRight className="btn-arrow-diagonal h-3 w-3" />
             </TransitionLink>
           </div>
         </div>

@@ -69,9 +69,9 @@ export function SummaryProjects() {
                             href={project.github}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="label-mono-sm flex cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
+                            className="group interactive-hover label-mono-sm flex cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
                           >
-                            Source <ArrowUpRight className="h-3 w-3" />
+                            Source <ArrowUpRight className="btn-arrow-diagonal h-3 w-3" />
                           </a>
                         )}
                         {project.deploy && (
@@ -79,16 +79,16 @@ export function SummaryProjects() {
                             href={project.deploy}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="label-mono-sm flex cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
+                            className="group interactive-hover label-mono-sm flex cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
                           >
-                            Live <ArrowUpRight className="h-3 w-3" />
+                            Live <ArrowUpRight className="btn-arrow-diagonal h-3 w-3" />
                           </a>
                         )}
                         <TransitionLink
                           to={`/projects/${id}`}
-                          className="interactive-hover label-mono-sm flex cursor-pointer items-center gap-1 border border-paper/25 px-3 py-1.5 text-paper/75 transition-[background-color,border-color,color] duration-150 hover:border-paper hover:bg-paper/10 hover:text-paper"
+                          className="group interactive-hover label-mono-sm flex cursor-pointer items-center gap-1 border border-paper/25 px-3 py-1.5 text-paper/75 transition-[background-color,border-color,color] duration-150 hover:border-paper hover:bg-paper/10 hover:text-paper"
                         >
-                          Case Study <ArrowUpRight className="h-3 w-3" />
+                          Case Study <ArrowUpRight className="btn-arrow-diagonal h-3 w-3" />
                         </TransitionLink>
                       </div>
                     </div>

@@ -83,10 +83,10 @@ export function SkillsSection() {
                       href={skill.doc}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="label-mono-sm flex shrink-0 cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
+                      className="group interactive-hover label-mono-sm flex shrink-0 cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
                       aria-label={`${skill.name} documentation`}
                     >
-                      Docs <ArrowUpRight className="h-3 w-3" />
+                      Docs <ArrowUpRight className="btn-arrow-diagonal h-3 w-3" />
                     </a>
                   </li>
                 ))}

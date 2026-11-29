@@ -240,7 +240,7 @@ export function ContactSection() {
               <button
                 type="submit"
                 disabled={status === 'loading'}
-                className="btn-light interactive-hover mt-1 cursor-pointer justify-center disabled:cursor-not-allowed disabled:opacity-60"
+                className="btn-light mt-1 cursor-pointer justify-center disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status === 'loading' ? (
                   <>
@@ -248,7 +248,7 @@ export function ContactSection() {
                   </>
                 ) : (
                   <>
-                    SEND MESSAGE <SendHorizontal />
+                    SEND MESSAGE <SendHorizontal className="btn-arrow h-4 w-4" />
                   </>
                 )}
               </button>

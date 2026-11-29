@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react';
 import { Reveal } from '../../components/ui/Reveal';
 import { HeroMeta, type HeroMetaRow } from '../../components/ui/HeroMeta';
+import { ArrowUpRight } from '../../components/ui/icons';
 import { HERO, SOCIALS, LOCATION } from '../../data/profile';
 
 /** Info singkat hero — dekorasi, bukan link (redup → terang saat hover). */
@@ -66,17 +67,21 @@ export function Hero() {
         <div className="mt-8 flex flex-wrap items-center gap-4">
           <a
             href={`mailto:${SOCIALS.email}`}
-            className="interactive-hover label-mono-sm cursor-pointer border border-paper/25 px-5 py-2.5 text-paper/70 transition-colors duration-200 hover:border-paper/60 hover:text-paper"
+            className="group interactive-hover label-mono-sm inline-flex cursor-pointer items-center gap-2 border border-paper/25 px-5 py-2.5 text-paper/70 transition-[background-color,border-color,color] duration-200 hover:border-paper hover:bg-paper/10 hover:text-paper"
           >
             GET IN TOUCH
+            <ArrowUpRight className="btn-arrow-diagonal h-3.5 w-3.5" />
           </a>
           <a
             href={SOCIALS.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="label-mono-sm cursor-pointer text-paper/55 transition-colors duration-200 hover:text-paper"
+            className="group interactive-hover label-mono-sm cursor-pointer text-paper/55 transition-colors duration-200 hover:text-paper"
           >
-            GitHub ↗
+            GitHub{' '}
+            <span className="btn-arrow-diagonal inline-block" aria-hidden="true">
+              ↗
+            </span>
           </a>
         </div>
       </Reveal>

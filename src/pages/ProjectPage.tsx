@@ -110,9 +110,9 @@ export default function ProjectPage() {
             <Reveal stagger>
               <TransitionLink
                 to="/about"
-                className="label-mono-sm mb-10 flex cursor-pointer items-center gap-2 text-paper/55 transition-colors duration-150 hover:text-paper"
+                className="group interactive-hover label-mono-sm mb-10 flex cursor-pointer items-center gap-2 text-paper/55 transition-colors duration-150 hover:text-paper"
               >
-                <ArrowLeft className="h-3.5 w-3.5" />
+                <ArrowLeft className="btn-arrow-left h-3.5 w-3.5" />
                 Back to projects
               </TransitionLink>
 
@@ -152,7 +152,7 @@ export default function ProjectPage() {
                     rel="noopener noreferrer"
                     className="btn-ghost interactive-hover inline-flex cursor-pointer items-center gap-2"
                   >
-                    Source Code <ArrowUpRight className="h-4 w-4" />
+                    Source Code <ArrowUpRight className="btn-arrow-diagonal h-4 w-4" />
                   </a>
                 )}
                 {project.deploy && (
@@ -162,7 +162,7 @@ export default function ProjectPage() {
                     rel="noopener noreferrer"
                     className="btn-light interactive-hover inline-flex cursor-pointer items-center gap-2"
                   >
-                    View Live <ArrowUpRight className="h-4 w-4" />
+                    View Live <ArrowUpRight className="btn-arrow-diagonal h-4 w-4" />
                   </a>
                 )}
               </div>

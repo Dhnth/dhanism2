@@ -6,6 +6,7 @@ import SiteHeader from './SiteHeader';
 import Menu from './Menu';
 import PageTransition from './PageTransition';
 import SmoothScroll from './SmoothScroll';
+import CursorCircle from './CursorCircle';
 export default function AppShell() {
   return (
     <UIProvider>
@@ -19,6 +20,7 @@ export default function AppShell() {
         </a>
         <SiteHeader />
         <Menu />
+        <CursorCircle />
         <PageTransition />
         <main id="main" tabIndex={-1} className="min-h-screen">
           <Suspense fallback={<div className="min-h-screen bg-black" />}>

@@ -44,10 +44,10 @@ export function EducationSection() {
                       href={edu.maps}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="label-mono-sm flex shrink-0 cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
+                      className="group interactive-hover label-mono-sm flex shrink-0 cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
                       aria-label={`${edu.institution} maps`}
                     >
-                      Maps <ArrowUpRight className="h-3 w-3" />
+                      Maps <ArrowUpRight className="btn-arrow-diagonal h-3 w-3" />
                     </a>
                   </div>
                   <p className="mt-3 text-sm leading-relaxed text-paper/55">

@@ -35,10 +35,10 @@ export function SummarySkills() {
                     href={skill.doc}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="label-mono-sm flex shrink-0 cursor-pointer items-center gap-1 text-paper/60 transition-colors duration-150 hover:text-paper"
+                    className="group interactive-hover label-mono-sm flex shrink-0 cursor-pointer items-center gap-1 text-paper/60 transition-colors duration-150 hover:text-paper"
                     aria-label={`${skill.name} docs`}
                   >
-                    Docs <ArrowUpRight className="h-3 w-3" />
+                    Docs <ArrowUpRight className="btn-arrow-diagonal h-3 w-3" />
                   </a>
                 </div>
                 <p className="mt-2 text-xs text-paper/55 leading-relaxed">{skill.desc}</p>
@@ -106,13 +106,13 @@ export function SummaryCTA() {
               to="/about"
               className="btn-light interactive-hover inline-flex cursor-pointer items-center gap-2"
             >
-              Full Profile <ArrowUpRight className="h-4 w-4" />
+              Full Profile <ArrowUpRight className="btn-arrow-diagonal h-4 w-4" />
             </TransitionLink>
             <a
               href={`mailto:${SOCIALS.email}`}
               className="btn-ghost interactive-hover inline-flex cursor-pointer items-center gap-2"
             >
-              {SUMMARY.ctaLabel} <ArrowUpRight className="h-4 w-4" />
+              {SUMMARY.ctaLabel} <ArrowUpRight className="btn-arrow-diagonal h-4 w-4" />
             </a>
           </div>
         </Reveal>

@@ -285,7 +285,7 @@ export function IntroGate({
             ref={skipRef}
             type="button"
             onClick={finish}
-            className="absolute bottom-4 right-4 z-[3] min-h-11 text-xs font-extrabold hover:underline md:bottom-8 md:right-8"
+            className="absolute bottom-4 right-4 z-[3] min-h-11 text-xs font-extrabold transition-opacity duration-200 hover:opacity-60 hover:underline md:bottom-8 md:right-8"
             style={{ color: uiColor }}
           >
             Skip intro ↗

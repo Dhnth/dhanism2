@@ -71,9 +71,12 @@ function ProjectRow({ project }: { project: ProjectAbout }) {
                 href={project.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="label-mono-sm inline-flex cursor-pointer items-center gap-2 border-b border-paper/40 pb-1 text-paper transition-colors duration-200 hover:border-paper/20 hover:text-paper/60"
+                className="group interactive-hover label-mono-sm inline-flex cursor-pointer items-center gap-2 border-b border-paper/40 pb-1 text-paper transition-colors duration-200 hover:border-paper/20 hover:text-paper/60"
               >
-                Source ↗
+                Source{' '}
+                <span className="btn-arrow-diagonal inline-block" aria-hidden="true">
+                  ↗
+                </span>
               </a>
             )}
             {project.deploy && (
@@ -81,16 +84,22 @@ function ProjectRow({ project }: { project: ProjectAbout }) {
                 href={project.deploy}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="label-mono-sm inline-flex cursor-pointer items-center gap-2 border-b border-paper/40 pb-1 text-paper transition-colors duration-200 hover:border-paper/20 hover:text-paper/60"
+                className="group interactive-hover label-mono-sm inline-flex cursor-pointer items-center gap-2 border-b border-paper/40 pb-1 text-paper transition-colors duration-200 hover:border-paper/20 hover:text-paper/60"
               >
-                View Live ↗
+                View Live{' '}
+                <span className="btn-arrow-diagonal inline-block" aria-hidden="true">
+                  ↗
+                </span>
               </a>
             )}
             <TransitionLink
               to={`/projects/${project.id}`}
-              className="interactive-hover label-mono-sm inline-flex cursor-pointer items-center gap-2 border border-paper/30 px-4 py-2 text-paper transition-[background-color,border-color] duration-200 hover:border-paper hover:bg-paper/10"
+              className="group interactive-hover label-mono-sm inline-flex cursor-pointer items-center gap-2 border border-paper/30 px-4 py-2 text-paper transition-[background-color,border-color] duration-200 hover:border-paper hover:bg-paper/10"
             >
-              Case Study ↗
+              Case Study{' '}
+              <span className="btn-arrow-diagonal inline-block" aria-hidden="true">
+                ↗
+              </span>
             </TransitionLink>
           </div>
         </div>

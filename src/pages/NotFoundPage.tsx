@@ -1,6 +1,7 @@
 import RouteMeta from '../components/layout/RouteMeta';
 import { Reveal } from '../components/ui/Reveal';
 import { TransitionLink } from '../components/ui/TransitionLink';
+import { ArrowUpRight } from '../components/ui/icons';
 import { SiteFooter } from '../sections/SiteFooter';
 import { SITE_NAME } from '../data/profile';
 
@@ -34,13 +35,13 @@ export default function NotFoundPage() {
 
             <nav className="mt-10 flex flex-wrap justify-center gap-4" aria-label="Recovery navigation">
               <TransitionLink to="/" className="btn-light interactive-hover cursor-pointer">
-                Home
+                Home <ArrowUpRight className="btn-arrow-diagonal h-4 w-4" />
               </TransitionLink>
               <TransitionLink to="/about" className="btn-ghost interactive-hover cursor-pointer">
-                About
+                About <ArrowUpRight className="btn-arrow-diagonal h-4 w-4" />
               </TransitionLink>
               <TransitionLink to="/summary" className="btn-ghost interactive-hover cursor-pointer">
-                Summary
+                Summary <ArrowUpRight className="btn-arrow-diagonal h-4 w-4" />
               </TransitionLink>
             </nav>
           </Reveal>

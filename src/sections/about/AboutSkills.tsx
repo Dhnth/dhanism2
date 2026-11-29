@@ -87,10 +87,10 @@ export function AboutSkills() {
                         href={skill.doc}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="label-mono-sm mt-1 flex shrink-0 cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
+                        className="group interactive-hover label-mono-sm mt-1 flex shrink-0 cursor-pointer items-center gap-1 text-paper/55 transition-colors duration-150 hover:text-paper"
                         aria-label={`${skill.name} documentation`}
                       >
-                        Docs <ArrowUpRight className="h-3 w-3" />
+                        Docs <ArrowUpRight className="btn-arrow-diagonal h-3 w-3" />
                       </a>
                     </li>
                   ))}
@@ -120,7 +120,7 @@ export function AboutTrajectory() {
             to="/summary"
             className="btn-light interactive-hover mt-8 inline-flex cursor-pointer items-center gap-2"
           >
-            Go to Summary <ArrowUpRight className="h-4 w-4" />
+            Go to Summary <ArrowUpRight className="btn-arrow-diagonal h-4 w-4" />
           </TransitionLink>
         </Reveal>
       </div>
